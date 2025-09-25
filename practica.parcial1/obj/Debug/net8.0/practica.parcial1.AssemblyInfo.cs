@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("practica.parcial1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+89c5c66ccf3404c9895a09b9225fab3d3672d1e9")]
 [assembly: System.Reflection.AssemblyProductAttribute("practica.parcial1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("practica.parcial1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

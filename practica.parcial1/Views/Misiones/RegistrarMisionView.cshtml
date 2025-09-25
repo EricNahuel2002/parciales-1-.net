@@ -1,0 +1,27 @@
+﻿@model MisionViewModel;
+@{
+    ViewData["Title"] = "Registrar mision";
+}
+<div class="d-flex">
+    <form asp-controller="Misiones" asp-action="Registrar" method="post"
+          class="p-4 bg-light rounded shadow-sm" style="max-width: 500px; margin:auto;">
+        <div class="mb-3">
+            <label asp-for="NombreSuperheroe" class="form-label"></label>
+            <input asp-for="NombreSuperheroe" class="form-control" />
+            <span asp-validation-for="NombreSuperheroe" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="CantidadVillanosDerrotados" class="form-label"></label>
+            <input asp-for="CantidadVillanosDerrotados" class="form-control" type="number" />
+            <span asp-validation-for="CantidadVillanosDerrotados" class="text-danger"></span>
+        </div>
+        <div class="mb-3">
+            <label asp-for="HorasMision" class="form-label"></label>
+            <input asp-for="HorasMision" class="form-control" type="number" />
+            <span asp-validation-for="HorasMision" class="text-danger"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Registrar</button>
+    </form>
+
+    <a asp-controller="Presentacion" asp-action="Bienvenido">Volver al menu principal</a>
+</div>

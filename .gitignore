@@ -1,0 +1,33 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+bin/
+obj/
+Debug/
+Release/
+
+# Rider / JetBrains
+.idea/
+*.sln.iml
+
+# Rider caches
+*.dotCover
+
+# Visual Studio Code
+.vscode/
+
+# Paquetes NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Otros archivos temporales
+*.log
+*.tmp
+*.DS_Store
+*.swp

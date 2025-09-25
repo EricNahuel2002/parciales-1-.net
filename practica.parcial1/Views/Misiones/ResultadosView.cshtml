@@ -1,0 +1,38 @@
+﻿@using Entidad;
+@model List<Mision>;
+
+<h2 class="mb-4">Listado de Misiones</h2>
+
+@if (Model == null || !Model.Any())
+{
+    <div class="alert alert-info">
+        No hay misiones registradas.
+    </div>
+}
+else
+{
+    <h2><span>@TempData["MisionMasReciente"]</span></h2>
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>#IdMisión</th>
+                <th>Superhéroe</th>
+                <th>Villanos Derrotados</th>
+                <th>Horas de Misión</th>
+                <th>Índice de Eficiencia</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var m in Model)
+            {
+                <tr>
+                    <td>@m.Id</td>
+                    <td>@m.NombreSuperheroe</td>
+                    <td>@m.CantidadVillanosDerrotados</td>
+                    <td>@m.HorasMision</td>
+                    <td>@m.IndiceEficiencia</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
